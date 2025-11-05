@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentiment Analysis | NLP + Deep Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sentiment Analysis</h1>
+            <p>Using Natural Language Processing (NLP) and Deep Learning (DL) technologies</p>
+        </header>
+
+        <div class="main-content">
+            <section class="input-section">
+                <h2>Analyze Text Sentiment</h2>
+                <textarea id="textInput" placeholder="Enter your text here for sentiment analysis...">I absolutely love this product! It has completely changed how I work and made everything so much easier. The customer service was exceptional too!</textarea>
+                <div class="button-group">
+                    <button id="analyzeBtn" class="btn btn-primary">Analyze Sentiment</button>
+                    <button id="clearBtn" class="btn btn-secondary">Clear Text</button>
+                </div>
+                
+                <div class="example-texts">
+                    <h3>Try these examples:</h3>
+                    <div class="example-buttons">
+                        <button class="example-btn" data-text="I love this product! It's amazing and works perfectly.">Positive</button>
+                        <button class="example-btn" data-text="This is the worst service I've ever experienced. Absolutely terrible.">Negative</button>
+                        <button class="example-btn" data-text="The product arrived on time and works as expected.">Neutral</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="output-section">
+                <h2>Analysis Results</h2>
+                <div class="result-container">
+                    <div id="sentimentResult" class="sentiment-display neutral">
+                        <div class="sentiment-icon">😐</div>
+                        <div class="sentiment-text">Awaiting analysis...</div>
+                    </div>
+                    
+                    <div class="confidence-meter">
+                        <div class="confidence-label">
+                            <span>Confidence Level:</span>
+                            <span id="confidenceValue">0%</span>
+                        </div>
+                        <div class="confidence-bar">
+                            <div id="confidenceFill" class="confidence-fill"></div>
+                        </div>
+                    </div>
+                    
+                    <div id="detailedResults" class="detailed-results">
+                        <p>Enter text and click "Analyze Sentiment" to see detailed results.</p>
+                    </div>
+                    
+                    <div class="analysis-details" id="analysisDetails">
+                        <!-- Dynamic content will be inserted here -->
+                    </div>
+                </div>
+            </section>
+
+            <section class="tech-section">
+                <h2>Technology Stack</h2>
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">🤖</div>
+                        <h3>Deep Learning</h3>
+                        <p>Neural networks with LSTM/Transformer architectures for understanding contextual sentiment patterns.</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">📊</div>
+                        <h3>Natural Language Processing</h3>
+                        <p>Advanced text processing with tokenization, embeddings, and semantic analysis.</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🔍</div>
+                        <h3>Word Embeddings</h3>
+                        <p>Word2Vec, GloVe, and BERT embeddings for understanding word relationships and context.</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">⚡</div>
+                        <h3>Real-time Analysis</h3>
+                        <p>Fast inference with optimized models for instant sentiment classification.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <p>Sentiment Analysis Tool &copy; 2023 | Powered by Python Flask, NLP & Deep Learning</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
